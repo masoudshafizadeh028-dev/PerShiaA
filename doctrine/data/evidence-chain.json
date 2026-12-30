@@ -1,0 +1,475 @@
+{
+  "title": "زنجیرهٔ شواهد تا اقدام",
+  "generated": "2026-12-30T15:56:13Z",
+  "rule": "ادعایی که URL یا نقل‌قول ثبت‌شده ندارد «نیازمند بازبینی» است و به‌عنوان واقعیت تأییدشده نمایش داده نمی‌شود.",
+  "steps": [
+    {
+      "id": "source",
+      "index": 1,
+      "title": "منبع و نقل‌قول",
+      "question": "شاهد از کجا آمده و دقیقاً چه می‌گوید؟",
+      "records": [
+        "نشانی (URL) یا شناسهٔ سند",
+        "متن دقیق نقل‌قول",
+        "تاریخ دسترسی",
+        "درجهٔ اعتماد به منبع"
+      ],
+      "focal": false
+    },
+    {
+      "id": "claim",
+      "index": 2,
+      "title": "ادعای اتمی",
+      "question": "گزاره به ادعاهای مستقل و قابل‌آزمون شکسته شده است؟",
+      "records": [
+        "متن یک ادعای واحد",
+        "برچسب نوع: واقعیت، ارزیابی، فرضیه یا توصیه",
+        "کد اطمینان [F] یا [I] یا [H] یا [M]"
+      ],
+      "focal": false
+    },
+    {
+      "id": "relation",
+      "index": 3,
+      "title": "رابطهٔ شاهد",
+      "question": "این نقل‌قول ادعا را پشتیبانی می‌کند، به چالش می‌کشد یا زمینه می‌دهد؟",
+      "records": [
+        "پیوند هر نقل‌قول به یک ادعا",
+        "نوع رابطه: پشتیبان، چالشی یا زمینه",
+        "شدت رابطه از ۱ تا ۵"
+      ],
+      "focal": false
+    },
+    {
+      "id": "assess",
+      "index": 4,
+      "title": "ارزیابی و فرضیهٔ رقیب",
+      "question": "اطمینان از پوشش شاهد می‌آید؛ چه فرضیهٔ رقیبی این ادعا را رد می‌کند؟",
+      "records": [
+        "اطمینان مشتق از شاهد، نه از قوت متن",
+        "فرضیهٔ رقیب و شاخص رد آن",
+        "پوشش شاهد: URL و نقل‌قول ثبت‌شده"
+      ],
+      "focal": true
+    },
+    {
+      "id": "action",
+      "index": 5,
+      "title": "اقدام پیشنهادی",
+      "question": "با این ادعا و این شاهد چه باید کرد؟",
+      "records": [
+        "اقدام کم‌هزینه و برگشت‌پذیر",
+        "مالک و مهلت",
+        "شاخصی برای بازبینی نتیجه"
+      ],
+      "focal": false
+    }
+  ],
+  "claims": [
+    {
+      "index": 1,
+      "statement": "نظام سیاسی ایران بر محور ولایت فقیه و مردم‌سالاری دینی استوار است",
+      "claim_type": "واقعیت",
+      "type_label": "واقعیت مستند",
+      "certainty_code": "F",
+      "certainty": "[F] واقعیت مستند / قطعی",
+      "provenance": "seed",
+      "sources": [
+        {
+          "source": "پایگاه اطلاع‌رسانی دفتر حفظ و نشر آثار حضرت آیت‌الله خامنه‌ای (KHAMENEI.IR) — بیانات در دیدار اعضای مجلس خبرگان رهبری، ۱۳۹۰/۰۶/۱۷",
+          "url": "https://farsi.khamenei.ir/speech-content?id=17226",
+          "quote": "اولْ کسی که در مقام نظر و در مقام عمل - توأماً - یک نظام ایجاد کرد، امام بزرگوار ما بود؛ که مردم‌سالاری دینی را مطرح کرد، مسئله‌ی ولایت فقیه را مطرح کرد. بر اساس این مبنا، نظام اسلامی بر سر پا شد.",
+          "access_time": "2026-12-30",
+          "confidence": 0.8,
+          "has_url": true,
+          "has_quote": true,
+          "status": "documented",
+          "status_label": "مستند"
+        }
+      ],
+      "source_count": 1,
+      "sources_with_url": 1,
+      "sources_with_quote": 1,
+      "status": "documented",
+      "status_label": "مستند",
+      "needs_review": false,
+      "is_fact": true,
+      "verified_fact": true,
+      "unverified_fact": false,
+      "steps": [
+        {
+          "id": "source",
+          "index": 1,
+          "status": "documented",
+          "detail": "1 منبع ثبت‌شده · 1 با URL · 1 با نقل‌قول"
+        },
+        {
+          "id": "claim",
+          "index": 2,
+          "status": "documented",
+          "detail": "ادعای اتمی با برچسب «واقعیت» و کد اطمینان F"
+        },
+        {
+          "id": "relation",
+          "index": 3,
+          "status": "documented",
+          "detail": "1 نقل‌قول متصل به ادعا"
+        },
+        {
+          "id": "assess",
+          "index": 4,
+          "status": "documented",
+          "detail": "پوشش شاهد کامل است؛ اطمینان از شاهد ثبت‌شده پشتیبانی می‌شود"
+        },
+        {
+          "id": "action",
+          "index": 5,
+          "status": "documented",
+          "detail": "قابل استناد با ارجاع به منبع ثبت‌شده؛ بازبینی در چرخهٔ بعدی"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "statement": "اقتصاد مقاومتی با سه رکن درون‌زایی، برون‌نگری و مردم‌محوری تعریف می‌شود",
+      "claim_type": "واقعیت",
+      "type_label": "واقعیت مستند",
+      "certainty_code": "F",
+      "certainty": "[F] واقعیت مستند / قطعی",
+      "provenance": "seed",
+      "sources": [
+        {
+          "source": "پایگاه اطلاع‌رسانی دفتر حفظ و نشر آثار حضرت آیت‌الله خامنه‌ای (KHAMENEI.IR) — بیانات در حرم مطهر رضوی، ۱۳۹۳/۰۱/۰۱",
+          "url": "https://farsi.khamenei.ir/speech-content?id=25993",
+          "quote": "نه، درون‌زا است، امّا برون‌گرا است؛ با اقتصادهای جهانی تعامل دارد، با اقتصادهای کشورهای دیگر با قدرت مواجه میشود.",
+          "access_time": "2026-12-30",
+          "confidence": 0.6,
+          "has_url": true,
+          "has_quote": true,
+          "status": "documented",
+          "status_label": "مستند"
+        },
+        {
+          "source": "پایگاه اطلاع‌رسانی دفتر حفظ و نشر آثار حضرت آیت‌الله خامنه‌ای (KHAMENEI.IR) — بیانات در حرم مطهر رضوی، ۱۳۹۳/۰۱/۰۱",
+          "url": "https://farsi.khamenei.ir/speech-content?id=25993",
+          "quote": "سوّم اینکه این اقتصادی که به عنوان اقتصاد مقاومتی مطرح میشود، مردم‌بنیاد است؛ یعنی بر محور دولت نیست و اقتصاد دولتی نیست، اقتصاد مردمی است؛ با اراده‌ی مردم، سرمایه‌ی مردم، حضور مردم تحقّق پیدا میکند.",
+          "access_time": "2026-12-30",
+          "confidence": 0.6,
+          "has_url": true,
+          "has_quote": true,
+          "status": "documented",
+          "status_label": "مستند"
+        }
+      ],
+      "source_count": 2,
+      "sources_with_url": 2,
+      "sources_with_quote": 2,
+      "status": "documented",
+      "status_label": "مستند",
+      "needs_review": false,
+      "is_fact": true,
+      "verified_fact": true,
+      "unverified_fact": false,
+      "steps": [
+        {
+          "id": "source",
+          "index": 1,
+          "status": "documented",
+          "detail": "2 منبع ثبت‌شده · 2 با URL · 2 با نقل‌قول"
+        },
+        {
+          "id": "claim",
+          "index": 2,
+          "status": "documented",
+          "detail": "ادعای اتمی با برچسب «واقعیت» و کد اطمینان F"
+        },
+        {
+          "id": "relation",
+          "index": 3,
+          "status": "documented",
+          "detail": "2 نقل‌قول متصل به ادعا"
+        },
+        {
+          "id": "assess",
+          "index": 4,
+          "status": "documented",
+          "detail": "پوشش شاهد کامل است؛ اطمینان از شاهد ثبت‌شده پشتیبانی می‌شود"
+        },
+        {
+          "id": "action",
+          "index": 5,
+          "status": "documented",
+          "detail": "قابل استناد با ارجاع به منبع ثبت‌شده؛ بازبینی در چرخهٔ بعدی"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "statement": "گذار از «دولت اسلامی» به «جامعه اسلامی» مستلزم گذر از گره بوروکراسی است",
+      "claim_type": "ارزیابی",
+      "type_label": "ارزیابی",
+      "certainty_code": "I",
+      "certainty": "[I] استنتاج / احتمالی",
+      "provenance": "seed",
+      "sources": [
+        {
+          "source": "پایگاه اطلاع‌رسانی دفتر حفظ و نشر آثار حضرت آیت‌الله خامنه‌ای (KHAMENEI.IR) — بیانات در دیدار دانشجویان کرمانشاه، ۱۳۹۰/۰۷/۲۴",
+          "url": "https://farsi.khamenei.ir/speech-content?id=17597",
+          "quote": "حلقه‌ی اول، انقلاب اسلامی است، بعد تشکیل نظام اسلامی است، بعد تشکیل دولت اسلامی است، بعد تشکیل جامعه‌ی اسلامی است، بعد تشکیل امت اسلامی است؛ این یک زنجیره‌ی مستمری است که به هم مرتبط است.",
+          "access_time": "2026-12-30",
+          "confidence": 0.45,
+          "has_url": true,
+          "has_quote": true,
+          "status": "documented",
+          "status_label": "مستند"
+        },
+        {
+          "source": "پایگاه اطلاع‌رسانی دفتر حفظ و نشر آثار حضرت آیت‌الله خامنه‌ای (KHAMENEI.IR) — بیانات در دیدار دانشجویان کرمانشاه، ۱۳۹۰/۰۷/۲۴",
+          "url": "https://farsi.khamenei.ir/speech-content?id=17597",
+          "quote": "بعد از آنکه دولت اسلامی تشکیل شد، مسئولیت و تعهد این دولت اسلامی این است که جامعه‌ی اسلامی را تحقق ببخشد.",
+          "access_time": "2026-12-30",
+          "confidence": 0.45,
+          "has_url": true,
+          "has_quote": true,
+          "status": "documented",
+          "status_label": "مستند"
+        }
+      ],
+      "source_count": 2,
+      "sources_with_url": 2,
+      "sources_with_quote": 2,
+      "status": "documented",
+      "status_label": "مستند",
+      "needs_review": false,
+      "is_fact": false,
+      "verified_fact": false,
+      "unverified_fact": false,
+      "steps": [
+        {
+          "id": "source",
+          "index": 1,
+          "status": "documented",
+          "detail": "2 منبع ثبت‌شده · 2 با URL · 2 با نقل‌قول"
+        },
+        {
+          "id": "claim",
+          "index": 2,
+          "status": "documented",
+          "detail": "ادعای اتمی با برچسب «ارزیابی» و کد اطمینان I"
+        },
+        {
+          "id": "relation",
+          "index": 3,
+          "status": "documented",
+          "detail": "2 نقل‌قول متصل به ادعا"
+        },
+        {
+          "id": "assess",
+          "index": 4,
+          "status": "documented",
+          "detail": "پوشش شاهد کامل است؛ اطمینان از شاهد ثبت‌شده پشتیبانی می‌شود"
+        },
+        {
+          "id": "action",
+          "index": 5,
+          "status": "documented",
+          "detail": "قابل استناد با ارجاع به منبع ثبت‌شده؛ بازبینی در چرخهٔ بعدی"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "statement": "جنگ آینده عمدتاً در لایه شناختی-رسانه‌ای و سایبری تعیین می‌شود",
+      "claim_type": "فرضیه",
+      "type_label": "فرضیه",
+      "certainty_code": "H",
+      "certainty": "[H] فرضیه / گمانه‌زنی",
+      "provenance": "seed",
+      "sources": [
+        {
+          "source": "پایگاه اطلاع‌رسانی دفتر حفظ و نشر آثار حضرت آیت‌الله خامنه‌ای (KHAMENEI.IR) — بیانات در مراسم مشترک دانش‌آموختگی دانشجویان دانشگاه‌های افسری نیروهای مسلح، ۱۴۰۱/۰۷/۱۱",
+          "url": "https://farsi.khamenei.ir/speech-content?id=51048",
+          "quote": "امروز جنگهای دنیا جنگهای ترکیبی است. میدانید؛ جنگ سخت و جنگ نرم و جنگ فکری و جنگ فرهنگی و جنگ با سلاحهای گوناگون و جنگ شناختی و امثال اینها با همدیگر مایه‌ی تهاجم به یک ملّت یا یک کشور است.",
+          "access_time": "2026-12-30",
+          "confidence": 0.4,
+          "has_url": true,
+          "has_quote": true,
+          "status": "documented",
+          "status_label": "مستند"
+        }
+      ],
+      "source_count": 1,
+      "sources_with_url": 1,
+      "sources_with_quote": 1,
+      "status": "documented",
+      "status_label": "مستند",
+      "needs_review": false,
+      "is_fact": false,
+      "verified_fact": false,
+      "unverified_fact": false,
+      "steps": [
+        {
+          "id": "source",
+          "index": 1,
+          "status": "documented",
+          "detail": "1 منبع ثبت‌شده · 1 با URL · 1 با نقل‌قول"
+        },
+        {
+          "id": "claim",
+          "index": 2,
+          "status": "documented",
+          "detail": "ادعای اتمی با برچسب «فرضیه» و کد اطمینان H"
+        },
+        {
+          "id": "relation",
+          "index": 3,
+          "status": "documented",
+          "detail": "1 نقل‌قول متصل به ادعا"
+        },
+        {
+          "id": "assess",
+          "index": 4,
+          "status": "documented",
+          "detail": "پوشش شاهد کامل است؛ اطمینان از شاهد ثبت‌شده پشتیبانی می‌شود"
+        },
+        {
+          "id": "action",
+          "index": 5,
+          "status": "documented",
+          "detail": "قابل استناد با ارجاع به منبع ثبت‌شده؛ بازبینی در چرخهٔ بعدی"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "statement": "پیوند دکترین تمدنی با زیرساخت هوش مصنوعی بومی (PerShiA) متغیر مفقوده سند اولیه بود",
+      "claim_type": "توصیه",
+      "type_label": "توصیه",
+      "certainty_code": "M",
+      "certainty": "[M] متغیر مفقوده / نقص پوشش‌یافته",
+      "provenance": "seed",
+      "sources": [
+        {
+          "source": "نقشه ذهنی تمدنی m6",
+          "url": "",
+          "quote": "",
+          "access_time": "",
+          "confidence": 0.5,
+          "has_url": false,
+          "has_quote": false,
+          "status": "needs_review",
+          "status_label": "نیازمند بازبینی"
+        }
+      ],
+      "source_count": 1,
+      "sources_with_url": 0,
+      "sources_with_quote": 0,
+      "status": "needs_review",
+      "status_label": "نیازمند بازبینی",
+      "needs_review": true,
+      "is_fact": false,
+      "verified_fact": false,
+      "unverified_fact": false,
+      "steps": [
+        {
+          "id": "source",
+          "index": 1,
+          "status": "needs_review",
+          "detail": "1 منبع ثبت‌شده · 0 با URL · 0 با نقل‌قول"
+        },
+        {
+          "id": "claim",
+          "index": 2,
+          "status": "documented",
+          "detail": "ادعای اتمی با برچسب «توصیه» و کد اطمینان M"
+        },
+        {
+          "id": "relation",
+          "index": 3,
+          "status": "needs_review",
+          "detail": "0 نقل‌قول متصل از 1 منبع"
+        },
+        {
+          "id": "assess",
+          "index": 4,
+          "status": "needs_review",
+          "detail": "پوشش شاهد ناقص است؛ ارزیابی نیازمند بازبینی است"
+        },
+        {
+          "id": "action",
+          "index": 5,
+          "status": "pending",
+          "detail": "ثبت URL و نقل‌قول منبع پیش از استناد و اقدام"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_claims": 5,
+    "by_type": {
+      "واقعیت": 2,
+      "ارزیابی": 1,
+      "فرضیه": 1,
+      "توصیه": 1
+    },
+    "by_certainty_code": {
+      "F": 2,
+      "I": 1,
+      "H": 1,
+      "M": 1
+    },
+    "claims_with_source": 5,
+    "claims_with_url": 4,
+    "claims_without_url": 1,
+    "claims_with_quote": 4,
+    "claims_without_quote": 1,
+    "claims_needing_review": 1,
+    "claims_documented": 4,
+    "verified_facts": 2,
+    "unverified_facts": 0,
+    "documented_ratio": 0.8,
+    "total_sources": 7,
+    "sources_with_url": 6,
+    "sources_with_quote": 6,
+    "sources_with_access_time": 6,
+    "source_url_ratio": 0.857,
+    "source_quote_ratio": 0.857,
+    "gaps": [
+      {
+        "id": "no_source",
+        "label": "بدون هیچ منبع ثبت‌شده",
+        "count": 0
+      },
+      {
+        "id": "no_url",
+        "label": "بدون URL",
+        "count": 1
+      },
+      {
+        "id": "no_quote",
+        "label": "بدون نقل‌قول",
+        "count": 1
+      },
+      {
+        "id": "no_access_time",
+        "label": "بدون تاریخ دسترسی",
+        "count": 1
+      },
+      {
+        "id": "unverified_fact",
+        "label": "ادعای «واقعیت» تأییدنشده",
+        "count": 0
+      }
+    ]
+  },
+  "engine_profile": {
+    "total_claims": 5,
+    "certainty_distribution": {
+      "[F] واقعیت مستند / قطعی": 2,
+      "[I] استنتاج / احتمالی": 1,
+      "[H] فرضیه / گمانه‌زنی": 1,
+      "[M] متغیر مفقوده / نقص پوشش‌یافته": 1
+    },
+    "average_certainty_weight": 0.628
+  }
+}
