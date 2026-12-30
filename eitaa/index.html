@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4eee3">
+<meta name="description" content="روزی یک چالش ده‌ثانیه‌ای: دو جملهٔ شبیه‌هم می‌بینی و می‌گویی کدام‌یک عیناً در صفحهٔ منبع آمده. «نمی‌دانم» هم امتیاز دارد.">
+<title>اصیل یا جعلی؟ — برنامک ایتا</title>
+<!-- اسکریپت رسمی ایتا: باید در head و پیش از هر اسکریپت دیگری بارگذاری شود (developer.eitaa.com/docs/Develop/JsSDK) -->
+<script src="https://developer.eitaa.com/eitaa-web-app.js"></script>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button class="icon-btn" id="btn-back" type="button" data-action="back" aria-label="بازگشت" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <div class="brand"><img src="icon.svg" alt="" width="28" height="28"><span>اصیل یا جعلی؟</span></div>
+    <button class="icon-btn" id="btn-theme" type="button" data-action="theme" aria-label="تغییر تم روشن و تیره">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </header>
+
+  <main id="view" class="view" aria-live="polite">
+    <noscript><p class="notice">برای بازی، جاوااسکریپت را در ایتا روشن کن.</p></noscript>
+  </main>
+
+  <footer class="foot">
+    <span>اصیل یا جعلی؟</span><span class="dot">·</span><span>تمرین دقت در خواندن</span><span class="dot">·</span><a href="https://pershiaa.qd.je/" target="_blank" rel="noopener">PerShiaA</a>
+  </footer>
+</div>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <h2 id="modal-title"></h2>
+    <p id="modal-text"></p>
+    <button class="btn primary" type="button" data-action="modal-close">باشه، شروع کنیم</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

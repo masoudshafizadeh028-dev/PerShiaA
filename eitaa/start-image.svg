@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 608" role="img" aria-label="اصیل یا جعلی؟ — دو جمله؛ کدام‌یک عین حرف منبع است؟">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f2e6"/>
+      <stop offset="1" stop-color="#eadfc9"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.82" cy="0.12" r="0.7">
+      <stop offset="0" stop-color="#8e1f2f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8e1f2f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="card" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#3a2414" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1080" height="608" fill="url(#bg)"/>
+  <rect width="1080" height="608" fill="url(#warm)"/>
+  <!-- نوار تزئینی راست -->
+  <rect x="1004" y="0" width="76" height="608" fill="#8e1f2f" opacity="0.9"/>
+
+  <!-- عنوان -->
+  <g font-family="Vazirmatn, Tahoma, sans-serif" text-anchor="end">
+    <text x="948" y="196" font-size="104" font-weight="800" fill="#221c17">اصیل یا جعلی؟</text>
+    <text x="948" y="262" font-size="38" font-weight="500" fill="#6d6153">دو جمله؛ کدام‌یک عین حرف منبع است؟</text>
+  </g>
+
+  <!-- کارت سؤال -->
+  <g filter="url(#card)">
+    <rect x="118" y="318" width="560" height="218" rx="34" fill="#fffcf6" stroke="#e0d4bf" stroke-width="2"/>
+  </g>
+  <g font-family="Vazirmatn, Tahoma, sans-serif" text-anchor="end">
+    <text x="648" y="376" font-size="26" font-weight="700" fill="#8e1f2f">کدام یک عیناً در صفحهٔ منبع آمده؟</text>
+  </g>
+  <!-- گزینهٔ الف -->
+  <rect x="146" y="398" width="504" height="50" rx="16" fill="#f6e2e2" stroke="#8e1f2f" stroke-width="2"/>
+  <circle cx="612" cy="423" r="15" fill="#8e1f2f"/>
+  <text x="612" y="431" font-family="Vazirmatn, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">الف</text>
+  <rect x="290" y="415" width="296" height="16" rx="8" fill="#221c17" opacity="0.55"/>
+  <!-- گزینهٔ ب -->
+  <rect x="146" y="458" width="504" height="50" rx="16" fill="#fffcf6" stroke="#e0d4bf" stroke-width="2"/>
+  <circle cx="612" cy="483" r="15" fill="#d8c9b2"/>
+  <text x="612" y="491" font-family="Vazirmatn, Tahoma, sans-serif" font-size="18" font-weight="700" fill="#221c17" text-anchor="middle">ب</text>
+  <rect x="290" y="475" width="296" height="16" rx="8" fill="#221c17" opacity="0.3"/>
+
+  <!-- نشان تیک -->
+  <g filter="url(#card)">
+    <circle cx="826" cy="444" r="92" fill="#1b6e47"/>
+  </g>
+  <path d="M782 446 L814 478 L876 410" fill="none" stroke="#fbf4e6" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- پایین -->
+  <g font-family="Vazirmatn, Tahoma, sans-serif" text-anchor="end">
+    <text x="948" y="576" font-size="24" font-weight="500" fill="#6d6153">روزی یک چالش · «نمی‌دانم» هم امتیاز دارد</text>
+  </g>
+</svg>
